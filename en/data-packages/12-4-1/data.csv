@@ -1,0 +1,13 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,Ministère des Affaires Locales et de l’Environnement,SG_HAZ_CMRBASEL,788,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Ministère des Affaires Locales et de l’Environnement,SG_HAZ_CMRBASEL,788,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Ministère des Affaires Locales et de l’Environnement,SG_HAZ_CMRBASEL,788,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,Agence Nationale de Protection de l’Environnement (ANPE),SG_HAZ_CMRMNTRL,788,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Agence Nationale de Protection de l’Environnement (ANPE),SG_HAZ_CMRMNTRL,788,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Agence Nationale de Protection de l’Environnement (ANPE),SG_HAZ_CMRMNTRL,788,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,Ministère des Affaires Locales et de l’Environnement,SG_HAZ_CMRROTDAM,788,PT,2025-03-21T00:00:00,2020-2024,10.0
+2020,A,0,Ministère des Affaires Locales et de l’Environnement,SG_HAZ_CMRROTDAM,788,PT,2025-03-21T00:00:00,2020-2024,71.0
+2025,A,0,Ministère des Affaires Locales et de l’Environnement,SG_HAZ_CMRROTDAM,788,PT,2025-03-21T00:00:00,2020-2024,95.08
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,788,PT,2025-03-21T00:00:00,2020-2024,50.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,788,PT,2025-03-21T00:00:00,2020-2024,63.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,788,PT,2025-03-21T00:00:00,2020-2024,40.0

@@ -1,0 +1,14 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2014,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,None,PT,2025-03-21T00:00:00,2021,52.15
+2015,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,None,PT,2025-03-21T00:00:00,2021,50.8
+2016,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,None,PT,2025-03-21T00:00:00,2021,50.07
+2017,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,None,PT,2025-03-21T00:00:00,2021,51.58
+2021,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,None,PT,2025-03-21T00:00:00,2021,54.85
+2014,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,F,PT,2025-03-21T00:00:00,2017,56.11
+2015,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,F,PT,2025-03-21T00:00:00,2017,58.45
+2016,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,F,PT,2025-03-21T00:00:00,2017,59.02
+2017,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,F,PT,2025-03-21T00:00:00,2017,60.39
+2014,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,M,PT,2025-03-21T00:00:00,2017,52.04
+2015,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,M,PT,2025-03-21T00:00:00,2017,50.58
+2016,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,M,PT,2025-03-21T00:00:00,2017,49.81
+2017,A,0,UNODC calculations based on national data,VC_PRS_UNSNT,788,M,PT,2025-03-21T00:00:00,2017,51.33

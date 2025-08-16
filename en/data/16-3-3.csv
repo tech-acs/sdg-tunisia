@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2021,A,0,Population age 18 and above,"Enquête nationale sur la perception de la population tunisienne en matière de sécurité, de libertés et de gouvernance locale, 2021",SP_DISP_RESOL,788,None,PT,2025-03-21T00:00:00,2021,94.2
+2021,A,0,Population age 18 and above,"Enquête nationale sur la perception de la population tunisienne en matière de sécurité, de libertés et de gouvernance locale, 2023",SP_DISP_RESOL,788,F,PT,2025-03-21T00:00:00,2021,97.8
+2021,A,0,Population age 18 and above,"Enquête nationale sur la perception de la population tunisienne en matière de sécurité, de libertés et de gouvernance locale, 2022",SP_DISP_RESOL,788,M,PT,2025-03-21T00:00:00,2021,92.2

@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_PRR_PHYV,788,F,PT,2025-03-26T00:00:00,2023,43.57
+2023,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_PRR_PHYV,788,F,PT,2025-03-26T00:00:00,2023,32.19
+2018,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_PRR_PHYV,788,M,PT,2025-03-26T00:00:00,2023,26.3
+2023,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_PRR_PHYV,788,M,PT,2025-03-26T00:00:00,2023,21.71
+2018,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_PRR_ROBB,788,F,PT,2025-03-26T00:00:00,2023,51.09
+2023,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_PRR_ROBB,788,F,PT,2025-03-26T00:00:00,2023,49.56
+2018,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_PRR_ROBB,788,M,PT,2025-03-26T00:00:00,2023,41.36
+2023,A,0,Survey sample covers women and men aged 15-49,Multiple Indicator Cluster Surveys,VC_PRR_ROBB,788,M,PT,2025-03-26T00:00:00,2023,38.1

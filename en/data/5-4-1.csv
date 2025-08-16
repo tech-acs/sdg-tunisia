@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2006,A,0,Calculated by UNSD based on available country data from the Time Budget of Women and Men in Tunisia to apply ICATUS.,SL_DOM_TSPD,788,F,Y_GE15,PT,2025-03-13T00:00:00,2005-2006,21.94444
+2006,A,0,Calculated by UNSD based on available country data from the Time Budget of Women and Men in Tunisia to apply ICATUS.,SL_DOM_TSPD,788,M,Y_GE15,PT,2025-03-13T00:00:00,2005-2006,2.70833
+2006,A,0,Calculated by UNSD based on available country data from the Time Budget of Women and Men in Tunisia to apply ICATUS.,SL_DOM_TSPDCW,788,F,Y_GE15,PT,2025-03-13T00:00:00,2005-2006,1.66667
+2006,A,0,Calculated by UNSD based on available country data from the Time Budget of Women and Men in Tunisia to apply ICATUS.,SL_DOM_TSPDCW,788,M,Y_GE15,PT,2025-03-13T00:00:00,2005-2006,0.34722
+2006,A,0,Calculated by UNSD based on available country data from the Time Budget of Women and Men in Tunisia to apply ICATUS.,SL_DOM_TSPDDC,788,F,Y_GE15,PT,2025-03-13T00:00:00,2005-2006,20.27778
+2006,A,0,Calculated by UNSD based on available country data from the Time Budget of Women and Men in Tunisia to apply ICATUS.,SL_DOM_TSPDDC,788,M,Y_GE15,PT,2025-03-13T00:00:00,2005-2006,2.36111

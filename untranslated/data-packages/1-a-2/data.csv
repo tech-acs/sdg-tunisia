@@ -1,0 +1,72 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,24.59178
+2001,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,24.64776
+2002,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,22.88013
+2003,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,27.68429
+2004,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,27.83381
+2005,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,26.69569
+2006,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,26.86131
+2007,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,26.42863
+2008,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,25.25867
+2009,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,25.26201
+2010,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,24.84683
+2012,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,20.99101
+2015,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,22.66534
+2019,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,17.64668
+2020,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,20.81348
+2021,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,19.75152
+2022,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,19.97026
+2023,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,18.1079
+2024,A,0,UNESCO Institute for Statistics. Sector Name: General government.,SD_XPD_ESED,788,PT,2025-03-14T00:00:00,2024,,17.8099
+2000,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),18.14703887
+2001,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),18.55355111
+2002,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),19.71969209
+2003,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),20.19079132
+2004,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),19.7322002
+2005,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),19.72766278
+2006,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),20.4109651
+2007,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),20.14965038
+2008,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),18.90090891
+2009,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),19.18989552
+2010,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),18.49963583
+2011,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),15.82981084
+2012,A,0,IMF,SG_XPD_EDUC,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),15.27492815
+2000,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),43.06923743
+2001,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),43.55815591
+2002,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),45.76113513
+2003,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),47.14828897
+2004,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),46.95997959
+2005,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),47.44284685
+2006,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),48.64822051
+2007,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),48.39615934
+2008,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),46.67295016
+2009,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),47.43405144
+2010,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),48.19918733
+2011,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),47.91524983
+2012,A,0,IMF,SG_XPD_ESSRV,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),48.49666539
+2000,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),6.187846597
+2001,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),6.065333983
+2002,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),5.852526554
+2003,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),5.711162066
+2004,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),5.310248357
+2005,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),5.188818289
+2006,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),5.164220087
+2007,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),4.810486571
+2008,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),4.443070347
+2009,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),4.620774177
+2010,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),4.710227864
+2011,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),4.107246401
+2012,A,0,IMF,SG_XPD_HLTH,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),4.461277859
+2000,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),18.73435197
+2001,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),18.93927082
+2002,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),20.18891649
+2003,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),21.24633559
+2004,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),21.91753103
+2005,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),22.52636578
+2006,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),23.07303532
+2007,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),23.43602239
+2008,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),23.32897091
+2009,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),24.49060679
+2010,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),25.66434294
+2011,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),28.02087448
+2012,A,0,IMF,SG_XPD_PROT,788,PT,2025-03-26T00:00:00,2012,Central Government Sector (incl. social security funds),28.7870425

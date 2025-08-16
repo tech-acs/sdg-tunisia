@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2001,A,0,Tunisia 2023 Multiple Indicator Cluster Survey,SH_FPL_MTMM,788,F,Y15T49,PT,2025-03-12T00:00:00,2023,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",71.1
+2011,A,0,Tunisia 2023 Multiple Indicator Cluster Survey,SH_FPL_MTMM,788,F,Y15T49,PT,2025-03-12T00:00:00,2023,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",73.2
+2018,A,0,Tunisia 2023 Multiple Indicator Cluster Survey,SH_FPL_MTMM,788,F,Y15T49,PT,2025-03-12T00:00:00,2023,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",62.7
+2023,A,0,Tunisia 2023 Multiple Indicator Cluster Survey,SH_FPL_MTMM,788,F,Y15T49,PT,2025-03-12T00:00:00,2023,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",68.7

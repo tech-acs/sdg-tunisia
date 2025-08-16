@@ -1,0 +1,419 @@
+
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="utf-8">
+            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+
+            <title>Disaggregation: CUST_BREAKDOWN_LB - SDG data build documentation</title>
+
+            <script defer src="https://use.fontawesome.com/releases/v5.15.1/js/all.js"></script>
+            <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/open-sdg/open-sdg-table@0.4.0/open-sdg-table.min.css">
+            <style>
+                .btn-primary {
+                    background-color: #00703c;
+                    padding: 8px 10px 7px;
+                    border: 2px solid transparent;
+                    border-radius: 0;
+                    color: #fff;
+                    box-shadow: 0 2px 0 #002d18;
+                    text-decoration: none;
+                }
+                .btn-primary:visited {
+                    color: #fff;
+                }
+                .btn-primary:hover, .btn-primary:not(:disabled):not(.disabled):active {
+                    background-color: #005a30;
+                    text-decoration: none;
+                    border: 2px solid transparent;
+                }
+                .btn-primary:focus:not(:active):not(:hover) {
+                    border-color: #fd0;
+                    color: #0b0c0c;
+                    background-color: #fd0;
+                    box-shadow: 0 2px 0 #0b0c0c;
+                }
+                a {
+                    color: #1D70B8;
+                    text-decoration: underline;
+                }
+                a:hover {
+                    color: #003078;
+                }
+                a:visited {
+                    color: #4c2c92;
+                }
+                .download-info {
+                    margin-left: 12px;
+                }
+                .table-striped tbody tr:nth-of-type(2n+1) {
+                    background-color: #f3f2f1;
+                }
+                #skiplink {
+                    position: absolute;
+                    top: 0;
+                    left: 50%;
+                    z-index: 10000;
+                    width: 250px;
+                    margin-left: -125px;
+                    padding: 10px;
+                    background: white;
+                    text-align: center;
+                    border: 1px solid #0b0c0c;
+                    color: #0b0c0c;
+                    display: block;
+                }
+                .sr-only-focusable:not(:focus):not(:focus-within) {
+                    position: absolute !important;
+                    width: 1px !important;
+                    height: 1px !important;
+                    padding: 0 !important;
+                    margin: -1px !important;
+                    overflow: hidden !important;
+                    clip: rect(0, 0, 0, 0) !important;
+                    white-space: nowrap !important;
+                    border: 0 !important;
+                }
+            </style>
+        </head>
+        <body>
+            <a class="sr-only-focusable" id="skiplink" href="#main-content" tabindex="0">Skip to main content</a>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container">
+                    <a class="navbar-brand" href="/sdg-tunisia/data-docs/index.html">SDG data build documentation</a>
+                </div>
+            </nav>
+            <main id="main-content" role="main">
+                <div class="container">
+                    <h1 style="margin:20px 0">Disaggregation: CUST_BREAKDOWN_LB</h1>
+                    <div>
+                        
+        <div role="navigation" aria-describedby="contents-heading">
+            <h2 id="contents-heading">On this page</h2>
+            <ul>
+                <li><a href="#values-used">Values used in disaggregation</a></li>
+                <li><a href="#indicators-using">Indicators using disaggregation</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2 id="values-used" tabindex="-1">Values used in disaggregation</h2>
+            
+        <div class="my-3">
+            <a href="values--disaggregation--cust_breakdown_lb.csv" role="button" class="btn btn-primary" aria-describedby="values--disaggregation--cust_breakdown_lb">Download CSV of values used in this disaggregation</a>
+            <div id="values--disaggregation--cust_breakdown_lb" class="download-info">Size: 946 Bytes</div>
+        </div>
+        
+            
+                <div class="total-rows">
+                    Total rows: <span class="total">44</span>
+                </div>
+                <table border="1" class="dataframe table table-striped table-bordered" id="values-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Value</th>
+      <th>Disaggregation combinations using this value</th>
+      <th>Number of indicators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="disaggregation-value--al-kāf-le-kef.html">Al-Kāf (Le Kef)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--al-mahdiyah-mahdia.html">Al-Mahdiyah (Mahdia)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--al-munastīr-monastir.html">Al-Munastīr (Monastir)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--al-qayrawān-kairouan.html">Al-Qayrawān (Kairouan)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--al-qaṣrayn-kasserine.html">Al-Qaṣrayn (Kasserine)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--albania.html">Albania</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--algeria.html">Algeria</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--banzart-bizerte.html">Banzart (Bizerte)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--croatia.html">Croatia</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--cyprus.html">Cyprus</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--douz-nord.html">Douz Nord</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--douz-sud.html">Douz Sud</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--egypt.html">Egypt</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--france.html">France</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--greece.html">Greece</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--israel.html">Israel</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--italy.html">Italy</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--jarbah-ḥawmat-as-sūq-djerba-houmt-souk.html">Jarbah Ḥawmat as-Sūq (Djerba Houmt Souk)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--jordan.html">Jordan</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--jundūbah-jendouba.html">Jundūbah (Jendouba)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--lebanon.html">Lebanon</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--libya.html">Libya</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--madanīn-médenine.html">Madanīn (Médenine)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--majāz-al-bāb-medjez-el-bab.html">Majāz al-Bāb (Medjez El Bab)</a></td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--malta.html">Malta</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--masakin-msaken.html">Masakin (M'saken)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--montane.html">Montane</a></td>
+      <td>25</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--nābul-nabeul.html">Nābul (Nabeul)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--qafṣah-gafsa.html">Qafṣah (Gafsa)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--qābis-gabès.html">Qābis (Gabès)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--remaining-mountain-area.html">Remaining mountain area</a></td>
+      <td>25</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--sayada-ksar-helal_moknine.html">Sayada-Ksar Helal_Moknine</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--silyānah-siliana.html">Silyānah (Siliana)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--state-of-palestine.html">State of Palestine</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--syrian-arab-republic.html">Syrian Arab Republic</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--sīdī-bū-zayd-sidi-bouzid.html">Sīdī Bū Zayd (Sidi Bouzid)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--sūsah-sousse.html">Sūsah (Sousse)</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--tawzar-tozeur.html">Tawzar (Tozeur)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--tunisia.html">Tunisia</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--turkey.html">Turkey</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--tūnis-tunis.html">Tūnis (Tunis)</a></td>
+      <td>5</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--united-states-of-america.html">United States of America</a></td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--zaghwān-zaghouan.html">Zaghwān (Zaghouan)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td><a href="disaggregation-value--ṣafāqis-sfax.html">Ṣafāqis (Sfax)</a></td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+  </tbody>
+</table>
+            <script type="text/javascript">
+            var sdgBuild = sdgBuild || {};
+            sdgBuild.tables = sdgBuild.tables || {};
+            sdgBuild.tables['values-table'] = [{"Value":"<a href=\"disaggregation-value--al-k\u0101f-le-kef.html\">Al-K\u0101f (Le Kef)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--al-mahdiyah-mahdia.html\">Al-Mahdiyah (Mahdia)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--al-munast\u012br-monastir.html\">Al-Munast\u012br (Monastir)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--al-qayraw\u0101n-kairouan.html\">Al-Qayraw\u0101n (Kairouan)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--al-qa\u1e63rayn-kasserine.html\">Al-Qa\u1e63rayn (Kasserine)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--albania.html\">Albania<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--algeria.html\">Algeria<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--banzart-bizerte.html\">Banzart (Bizerte)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--croatia.html\">Croatia<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--cyprus.html\">Cyprus<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--douz-nord.html\">Douz Nord<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--douz-sud.html\">Douz Sud<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--egypt.html\">Egypt<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--france.html\">France<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--greece.html\">Greece<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--israel.html\">Israel<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--italy.html\">Italy<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--jarbah-\u1e25awmat-as-s\u016bq-djerba-houmt-souk.html\">Jarbah \u1e24awmat as-S\u016bq (Djerba Houmt Souk)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--jordan.html\">Jordan<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--jund\u016bbah-jendouba.html\">Jund\u016bbah (Jendouba)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--lebanon.html\">Lebanon<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--libya.html\">Libya<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--madan\u012bn-m\u00e9denine.html\">Madan\u012bn (M\u00e9denine)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--maj\u0101z-al-b\u0101b-medjez-el-bab.html\">Maj\u0101z al-B\u0101b (Medjez El Bab)<\/a>","Disaggregation combinations using this value":3,"Number of indicators":2},{"Value":"<a href=\"disaggregation-value--malta.html\">Malta<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--masakin-msaken.html\">Masakin (M'saken)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--montane.html\">Montane<\/a>","Disaggregation combinations using this value":25,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--n\u0101bul-nabeul.html\">N\u0101bul (Nabeul)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--qaf\u1e63ah-gafsa.html\">Qaf\u1e63ah (Gafsa)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--q\u0101bis-gab\u00e8s.html\">Q\u0101bis (Gab\u00e8s)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--remaining-mountain-area.html\">Remaining mountain area<\/a>","Disaggregation combinations using this value":25,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--sayada-ksar-helal_moknine.html\">Sayada-Ksar Helal_Moknine<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--sily\u0101nah-siliana.html\">Sily\u0101nah (Siliana)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--state-of-palestine.html\">State of Palestine<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--syrian-arab-republic.html\">Syrian Arab Republic<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--s\u012bd\u012b-b\u016b-zayd-sidi-bouzid.html\">S\u012bd\u012b B\u016b Zayd (Sidi Bouzid)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--s\u016bsah-sousse.html\">S\u016bsah (Sousse)<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--tawzar-tozeur.html\">Tawzar (Tozeur)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--tunisia.html\">Tunisia<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--turkey.html\">Turkey<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--t\u016bnis-tunis.html\">T\u016bnis (Tunis)<\/a>","Disaggregation combinations using this value":5,"Number of indicators":4},{"Value":"<a href=\"disaggregation-value--united-states-of-america.html\">United States of America<\/a>","Disaggregation combinations using this value":1,"Number of indicators":1},{"Value":"<a href=\"disaggregation-value--zaghw\u0101n-zaghouan.html\">Zaghw\u0101n (Zaghouan)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3},{"Value":"<a href=\"disaggregation-value--\u1e63af\u0101qis-sfax.html\">\u1e62af\u0101qis (Sfax)<\/a>","Disaggregation combinations using this value":4,"Number of indicators":3}];
+            </script>
+            
+        </div>
+        <div>
+            <h2 id="indicators-using" tabindex="-1">Indicators using disaggregation</h2>
+            
+        <div class="my-3">
+            <a href="indicators--disaggregation--cust_breakdown_lb.csv" role="button" class="btn btn-primary" aria-describedby="indicators--disaggregation--cust_breakdown_lb">Download CSV of indicators using this disaggregation</a>
+            <div id="indicators--disaggregation--cust_breakdown_lb" class="download-info">Size: 58 Bytes</div>
+        </div>
+        
+            
+                <div class="total-rows">
+                    Total rows: <span class="total">6</span>
+                </div>
+                <table border="1" class="dataframe table table-striped table-bordered" id="indicators-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Indicator</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>#11-2-1</td>
+    </tr>
+    <tr>
+      <td>#11-3-1</td>
+    </tr>
+    <tr>
+      <td>#11-6-1</td>
+    </tr>
+    <tr>
+      <td>#11-7-1</td>
+    </tr>
+    <tr>
+      <td>#14-1-1</td>
+    </tr>
+    <tr>
+      <td>#15-4-2</td>
+    </tr>
+  </tbody>
+</table>
+            <script type="text/javascript">
+            var sdgBuild = sdgBuild || {};
+            sdgBuild.tables = sdgBuild.tables || {};
+            sdgBuild.tables['indicators-table'] = [{"Indicator":"#11-2-1"},{"Indicator":"#11-3-1"},{"Indicator":"#11-6-1"},{"Indicator":"#11-7-1"},{"Indicator":"#14-1-1"},{"Indicator":"#15-4-2"}];
+            </script>
+            
+        </div>
+        
+                    </div>
+                </div>
+            </div>
+            <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+            <script src="https://cdn.datatables.net/1.10.23/js/jquery.dataTables.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/gh/open-sdg/open-sdg-table@0.4.0/open-sdg-table.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+            <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+            <script>
+            if (typeof sdgBuild !== 'undefined' && sdgBuild.tables) {
+                var tableIds = Object.keys(sdgBuild.tables);
+                for (var i = 0; i < tableIds.length; i++) {
+                    var tableId = tableIds[i];
+                    $('#' + tableId).openSdgTable(sdgBuild.tables[tableId]).find('td').each(function() {
+                        if (!isNaN($(this).text())) {
+                            $(this).css('text-align', 'right');
+                        }
+                    })
+                }
+            }
+            </script>
+        </html>
+        

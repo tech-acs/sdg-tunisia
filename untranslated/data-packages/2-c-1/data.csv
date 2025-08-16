@@ -1,0 +1,27 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,PRODUCT,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-0.47
+2011,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-0.09
+2012,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,0.66
+2013,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,0.24
+2014,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-1.15
+2015,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-1.33
+2016,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-1.36
+2017,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-0.15
+2018,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-0.59
+2019,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-0.24
+2020,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,-0.76
+2021,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,0.21
+2022,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,1.41
+2023,A,0,Abnormally high defined as IFPA>=1. Moderately high defined as 0.5=<IFPA< 1. Twelve month average of monthly price anomalies,FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.,AG_FPA_CFPI,788,None,IX,2025-03-21T00:00:00,2023,2.1
+2015,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_111,IX,2025-03-21T00:00:00,2024,0.0
+2016,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_111,IX,2025-03-21T00:00:00,2024,0.2
+2017,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_111,IX,2025-03-21T00:00:00,2024,-0.5
+2018,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_111,IX,2025-03-21T00:00:00,2024,-1.2
+2019,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_111,IX,2025-03-21T00:00:00,2024,-0.7
+2020,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_111,IX,2025-03-21T00:00:00,2024,-0.27
+2015,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_113,IX,2025-03-21T00:00:00,2024,-0.3
+2016,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_113,IX,2025-03-21T00:00:00,2024,-0.3
+2017,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_113,IX,2025-03-21T00:00:00,2024,-0.5
+2018,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_113,IX,2025-03-21T00:00:00,2024,-0.7
+2019,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_113,IX,2025-03-21T00:00:00,2024,-0.5
+2020,O,0,NaN = A figure was not provided,NA,AG_FPA_COMM,788,CPC2_1_113,IX,2025-03-21T00:00:00,2024,-0.35

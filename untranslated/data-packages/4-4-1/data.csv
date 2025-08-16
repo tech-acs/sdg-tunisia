@@ -1,0 +1,22 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2019,18.5
+2018,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2019,18.5
+2019,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTATCH,PT,2025-03-14T00:00:00,2019,21.2
+2017,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2019,15.8
+2018,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2019,15.5
+2019,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTCDV,PT,2025-03-14T00:00:00,2019,17.2
+2017,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2019,20.5
+2018,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2019,19.5
+2019,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTCPT,PT,2025-03-14T00:00:00,2019,22.6
+2017,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2019,14.4
+2018,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2019,14.7
+2019,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTPRGM,PT,2025-03-14T00:00:00,2019,16.1
+2017,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTPST,PT,2025-03-14T00:00:00,2019,14.7
+2018,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTPST,PT,2025-03-14T00:00:00,2019,14.9
+2019,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTPST,PT,2025-03-14T00:00:00,2019,16.2
+2017,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2019,15.0
+2018,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2019,15.3
+2019,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTSFWR,PT,2025-03-14T00:00:00,2019,16.6
+2017,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2019,16.6
+2018,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2019,15.9
+2019,A,0,Aged 10 and older.,Institut National de la Statistique,SE_ADT_ACTS,788,SKILL_ICTSSHT,PT,2025-03-14T00:00:00,2019,18.2

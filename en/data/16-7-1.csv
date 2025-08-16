@@ -1,0 +1,112 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,OCCUPATION,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2023,A,0,administrative data,SG_DMK_JDC,788,None,Y0T44,ISCO08_2612,None,RO,2025-03-24T00:00:00,2023,,0.88166
+2023,A,0,administrative data,SG_DMK_JDC,788,None,Y0T44,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2023,,0.63125
+2023,A,0,administrative data,SG_DMK_JDC,788,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2023,,1.05059
+2023,A,0,administrative data,SG_DMK_JDC,788,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2023,,1.2406
+2023,A,0,administrative data,SG_DMK_JDC,788,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2023,,0.94941
+2023,A,0,administrative data,SG_DMK_JDC,788,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2023,,0.7594
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,_U,_U,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Assembly of People's Representatives), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,_U,_U,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Assembly of People's Representatives), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,_U,_U,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Assembly of People's Representatives), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,_U,_U,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Assembly of People's Representatives), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,_U,_U,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Assembly of People's Representatives), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,F,_U,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), No Age Data, Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,F,Y_GE46,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2022,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,F,Y_GE46,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2022,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,F,Y_GE46,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,F,Y_GE46,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,F,Y_GE46,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,F,Y0T45,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2022,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,F,Y0T45,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2022,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,_U,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), No Age Data, Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,_U,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), No Age Data, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,_U,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), No Age Data, Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,_U,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), No Age Data, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,_U,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), No Age Data, Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,_U,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), No Age Data, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,_U,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), No Age Data, Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,Y_GE46,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,Y_GE46,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,Y_GE46,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2022,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,788,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2022,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_UC,788,M,_U,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Upper chamber (National Council of Regions and Districts), No Age Data, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_UC,788,M,Y_GE46,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2025,"Bicameral: Upper chamber (National Council of Regions and Districts), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,788,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.50978
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,788,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.50978
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,788,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.30377
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,788,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.30563
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_UC,788,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Bicameral: Upper chamber (National Council of Regions and Districts), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.25138
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,788,M,_U,None,None,NUMBER,2025-05-13T00:00:00,2024,"Unicameral: (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,788,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,788,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,788,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_UC,788,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Upper chamber (National Council of Regions and Districts), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,788,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",86.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,788,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",86.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,788,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",86.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,788,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",68.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,788,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",68.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,788,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",39.63
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,788,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",39.63
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,788,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",39.63
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,788,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",44.44
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,788,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year, based on available age data collected after each election",44.4
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,788,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.73226
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,788,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.73226
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,788,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.73977
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,788,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.82956
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,788,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Bicameral: Lower chamber (Assembly of People's Representatives), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.84224
+2021,A,0,administrative register: public servants file,SG_DMK_PSRVC,788,None,Y0T34,AGG_PSP,None,RO,2025-03-24T00:00:00,2021,,0.67439
+2019,A,0,LFS - National Population and Employment Survey,SG_DMK_PSRVC,788,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2023,84 - Public administration and defence; compulsory social security,0.37791
+2021,A,0,LFS - National Population and Employment Survey,SG_DMK_PSRVC,788,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2023,84 - Public administration and defence; compulsory social security,0.74303
+2022,A,0,LFS - National Population and Employment Survey,SG_DMK_PSRVC,788,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2023,84 - Public administration and defence; compulsory social security,0.37939
+2023,A,0,LFS - National Population and Employment Survey,SG_DMK_PSRVC,788,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2023,84 - Public administration and defence; compulsory social security,0.32901
+2021,A,0,administrative register: public servants file,SG_DMK_PSRVC,788,F,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2021,,0.61065
+2021,A,0,administrative register: public servants file,SG_DMK_PSRVC,788,F,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2021,,0.6498
+2019,A,0,LFS - National Population and Employment Survey,SG_DMK_PSRVC,788,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2023,84 - Public administration and defence; compulsory social security,1.62209
+2021,A,0,LFS - National Population and Employment Survey,SG_DMK_PSRVC,788,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2023,84 - Public administration and defence; compulsory social security,1.25697
+2022,A,0,LFS - National Population and Employment Survey,SG_DMK_PSRVC,788,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2023,84 - Public administration and defence; compulsory social security,1.62061
+2023,A,0,LFS - National Population and Employment Survey,SG_DMK_PSRVC,788,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2023,84 - Public administration and defence; compulsory social security,1.67099
+2021,A,0,administrative register: public servants file,SG_DMK_PSRVC,788,M,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2021,,1.38935
+2021,A,0,administrative register: public servants file,SG_DMK_PSRVC,788,M,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2021,,1.3502

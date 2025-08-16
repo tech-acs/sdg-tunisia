@@ -1,0 +1,13 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2009,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTL,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,12.2
+2010,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTL,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,12.68
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTL,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,13.86
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTL,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,14.76
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTL,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,10.54
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTL,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,21.56
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTL_19ICLS,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,21.56
+2009,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTN,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,18.25
+2010,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTN,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,19.26
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTN,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,16.69
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTN,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,25.99
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Second quarter,LFS - National Population and Employment Survey,IC_GEN_MGTN_19ICLS,788,F,Y_GE15,PT,2025-03-15T00:00:00,2019,25.99

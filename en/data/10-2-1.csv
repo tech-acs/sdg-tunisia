@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1985,A,0,Based on data from NSHBCSL. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,788,B50,PT,2025-08-11T00:00:00,2021,17.6
+1990,A,0,Based on data from NSHBCSL. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,788,B50,PT,2025-08-11T00:00:00,2021,17.4
+1995,A,0,Based on data from NSHBCSL. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,788,B50,PT,2025-08-11T00:00:00,2021,17.9
+2000,A,0,Based on data from NSHBCSL. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,788,B50,PT,2025-08-11T00:00:00,2021,16.8
+2005,A,0,Based on data from NSHBCSL. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,788,B50,PT,2025-08-11T00:00:00,2021,14.7
+2010,A,0,Based on data from NSHBCSL. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,788,B50,PT,2025-08-11T00:00:00,2021,15.0
+2015,A,0,Based on data from NSHBCSL. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,788,B50,PT,2025-08-11T00:00:00,2021,10.5
+2021,A,0,Based on data from NSHBCSL. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,788,B50,PT,2025-08-11T00:00:00,2021,10.8

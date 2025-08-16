@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2001,A,0,"It refers to plastics, and collected and recycled metals as part of the paid public collection system.  Waste collected through the informal system (private collectors) are not included.",National Institute of statistics,EN_MWT_RCYR,788,PT,2025-03-21T00:00:00,2001,0.0678
+2001,A,0,"It refers to plastics, and collected and recycled metals as part of the paid public collection system.  Waste collected through the informal system (private collectors) are not included.",National Institute of statistics,EN_MWT_RCYV,788,T,2025-03-21T00:00:00,2001,800.00001
